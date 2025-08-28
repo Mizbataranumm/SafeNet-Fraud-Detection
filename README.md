@@ -43,6 +43,6 @@ It classifies messages as **Safe ✅** or **Suspicious ❌**, giving simple warn
 - Streamlit  
 
 ## Try it out
-👉 [Google Colab Demo]([https://colab.research.google.com/drive/1-ildbY6bUVxIMNHGQ8eVssY0YFEnvl27#scrollTo=uWrpRUSF4lE7])
+👉 [Google Colab Demo](https://colab.research.google.com/drive/1-ildbY6bUVxIMNHGQ8eVssY0YFEnvl27#scrollTo=uWrpRUSF4lE7)
 
 ---
